@@ -1,0 +1,5 @@
+{
+  "github.copilot.chat.baseUri": "http://127.0.0.1:1235/v1",
+  "github.copilot.chat.openaiModelId": "QWEN3.8",
+  "github.copilot.chat.openaiApiKey": "lm-studio"
+}
